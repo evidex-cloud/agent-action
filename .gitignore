@@ -1,0 +1,11 @@
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+
+# 内部规划文档（不随书公开发布）
+BOOK-PLAN.md
+DELIVERY.md
+OUTLINE.md
